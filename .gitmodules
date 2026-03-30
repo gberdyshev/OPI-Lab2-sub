@@ -1,0 +1,3 @@
+[submodule "OPI-Lab2"]
+	path = OPI-Lab2
+	url = git@github.com:gberdyshev/OPI-Lab2.git
